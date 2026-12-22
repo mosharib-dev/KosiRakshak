@@ -1,0 +1,73 @@
+text,category
+"गांव में पानी घुस गया है, घरों में कमर तक पानी है",flooding
+बाढ़ का पानी बस्ती में आ गया है,flooding
+खेत और घर सब डूब गए हैं,flooding
+Water entered many houses in our tola since morning,flooding
+Flood water has covered the village lane,flooding
+"पानी लगातार बढ़ रहा है, गांव पूरी तरह घिरा है",flooding
+बाढ़ से पूरा टोला प्रभावित है,flooding
+River overflowed and fields are submerged,flooding
+"सड़क पानी में डूबी है, गाड़ी नहीं जा सकती",road_blocked
+"मुख्य सड़क पर तीन फीट पानी भरा है, रास्ता बंद है",road_blocked
+The village road is under water and vehicles cannot pass,road_blocked
+Road to the health centre is blocked by flood water,road_blocked
+"रास्ता कट गया है, गांव का संपर्क बाहर से टूट गया",road_blocked
+"Embankment road breached, traffic stopped",road_blocked
+सड़क पर कीचड़ और पानी से आवागमन बंद है,road_blocked
+Access road to the school is cut off,road_blocked
+"पुल टूट गया है, पैदल भी पार करना खतरनाक है",bridge_damaged
+"कलवर्ट में दरार आ गई है, उस पर से गाड़ी न चलाएं",bridge_damaged
+The bridge over the canal has cracks and may collapse,bridge_damaged
+Culvert washed away after the flood,bridge_damaged
+छोटा पुल बह गया है,bridge_damaged
+"Wooden bridge damaged, unsafe for crossing",bridge_damaged
+पुल का एक हिस्सा धंस गया है,bridge_damaged
+Bridge railing broken and the approach road eroded,bridge_damaged
+बारिश और बाढ़ से मिट्टी का घर गिर गया,house_damage
+"छत टूट गई है, परिवार खुले में रह रहा है",house_damage
+Several houses collapsed due to water pressure,house_damage
+Wall of the house has cracked after continuous rain,house_damage
+"घर की दीवार गिर गई, सामान बह गया",house_damage
+"Roof damaged, rain water inside the house",house_damage
+झोपड़ी पूरी तरह बर्बाद हो गई,house_damage
+"House partially collapsed, family needs shelter",house_damage
+"बुजुर्ग की तबीयत बहुत खराब है, अस्पताल ले जाना है",health_emergency
+गर्भवती महिला को तुरंत स्वास्थ्य केंद्र ले जाने की ज़रूरत है,health_emergency
+"Child has fever and diarrhoea, no medicine available",health_emergency
+Patient needs urgent dialysis but road is closed,health_emergency
+"सांप काटने का मामला, तुरंत इलाज चाहिए",health_emergency
+"Snake bite case in the flooded hamlet, needs ambulance",health_emergency
+"कई लोग बीमार हैं, उल्टी दस्त हो रहे हैं",health_emergency
+Elderly person with heart problem needs medical help,health_emergency
+"हैंडपंप डूब गए हैं, पीने का पानी नहीं है",drinking_water_issue
+"पानी दूषित हो गया है, लोग गंदा पानी पीने को मजबूर हैं",drinking_water_issue
+"Drinking water supply stopped, tube well underwater",drinking_water_issue
+"Hand pump contaminated, people need clean water",drinking_water_issue
+पीने के पानी की भारी किल्लत है,drinking_water_issue
+"Water tanker needed, no safe water in the village",drinking_water_issue
+कुएं का पानी गंदा हो गया है,drinking_water_issue
+No clean drinking water for children since two days,drinking_water_issue
+"बिजली के खंभे गिर गए हैं, दो दिन से बिजली नहीं है",electricity_disruption
+बिजली का तार पानी में पड़ा है,electricity_disruption
+Power cut for three days in the hamlet,electricity_disruption
+"Transformer damaged by flood water, no electricity",electricity_disruption
+बिजली आपूर्ति पूरी तरह बंद है,electricity_disruption
+Live wire hanging near the houses after storm,electricity_disruption
+Electricity supply disrupted since last night,electricity_disruption
+बिजली नहीं होने से मोबाइल चार्ज नहीं हो रहा,electricity_disruption
+"लोग छत पर फंसे हैं, तुरंत बचाव दल भेजें",rescue_assistance_request
+"कुछ परिवार पानी में फंस गए हैं, नाव चाहिए",rescue_assistance_request
+"Family stranded on roof, urgent rescue needed",rescue_assistance_request
+"People trapped in the house, water rising fast",rescue_assistance_request
+बाढ़ में फंसे लोगों को निकालने के लिए नाव की ज़रूरत है,rescue_assistance_request
+"Help, a boat is needed to evacuate 10 people from the island",rescue_assistance_request
+"एक आदमी बह गया है, खोज और बचाव की ज़रूरत है",rescue_assistance_request
+Rescue team required for stranded villagers near the embankment,rescue_assistance_request
+सरकारी राहत सामग्री के वितरण की सूची अपडेट करनी है,other
+Please update the register of affected families,other
+गांव में बैठक का समय बदला गया है,other
+Feedback about the relief camp food quality,other
+Need information about where to collect ration cards,other
+"सूचना देना चाहता हूं, कोई आपात स्थिति नहीं है",other
+Registration form for the camp is missing,other
+"Community awareness meeting planned next week, no emergency",other

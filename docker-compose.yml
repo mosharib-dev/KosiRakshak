@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: kosi
+      POSTGRES_PASSWORD: kosi_dev_password
+      POSTGRES_DB: kosirakshak
+    ports: ["5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U kosi -d kosirakshak"]
+      interval: 5s
+      retries: 10
+volumes:
+  pgdata:
